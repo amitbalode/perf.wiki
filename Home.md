@@ -1,14 +1,6 @@
-GenerateWorkLoad.java
-```
-[machine1 ~ : ~]$while true; do sleep 1; cat /proc/vmstat | grep -w 'nr_dirty\|nr_writeback' | xargs echo ;done
-nr_dirty 97837 nr_writeback 0
-nr_dirty 122740 nr_writeback 0
-nr_dirty 147979 nr_writeback 0
-nr_dirty 172830 nr_writeback 0
-nr_dirty 157491 nr_writeback 13158
-nr_dirty 150341 nr_writeback 15646
-nr_dirty 149117 nr_writeback 14147
-nr_dirty 146075 nr_writeback 13594
-nr_dirty 142542 nr_writeback 14434
-nr_dirty 131544 nr_writeback 18262
-```
+#GenerateDiskLoad is used to simulate disk load.#
+ Ex, java GenerateDiskLoad; GenerateDiskLoad command also take custom parameters.
+  speedInMBPerSec is used to specify speed of disk write.
+  fileSizeInMB is used to specify size of the file being written to disk.
+  iterations is used to loop through file creation multiple times.
+ Ex, java GenerateDiskLoad --speedInMBPerSec=100 --fileSizeInMB=1000 --iterations=2
